@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ambreen Sultana | Frontend Developer</title>
+  <meta name="description" content="Portfolio of Ambreen Sultana, frontend developer from Gilgit, Pakistan. Clean, responsive web pages with HTML, CSS and JavaScript." />
+  <meta name="theme-color" content="#000000" />
+  <meta property="og:title" content="Ambreen Sultana | Frontend Developer" />
+  <meta property="og:description" content="Clean, responsive web pages with HTML, CSS and JavaScript." />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239d6bff'/%3E%3Cstop offset='1' stop-color='%233d8bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Space Grotesk (big headings), Manrope (text), JetBrains Mono (small labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="assets/images/profile.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+  <!-- ===== Icons: drawn once here, used anywhere with <svg><use href="#i-name"/></svg> ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="icon-grad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#9fd8b8" /><stop offset="1" stop-color="#2a8a57" />
+      </linearGradient>
+      <linearGradient id="glyph-grad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#34a065" /><stop offset="1" stop-color="#2a8a57" />
+      </linearGradient>
+      <!-- the curved path the ribbon text runs along -->
+      <path id="ribbon-path" d="M -100 120 Q 360 10 720 70 T 1540 60" />
+    </defs>
+    <!-- UI icons -->
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/><path d="M22 10v6"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+    <!-- Skill & service icons -->
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+    <symbol id="i-html" viewBox="0 0 24 24"><path d="M4 3h16l-1.5 16L12 21l-6.5-2Z"/><path d="M16 7.5H8.5l.4 4h6.6l-.5 4.5L12 17l-3-1"/></symbol>
+    <symbol id="i-css" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></symbol>
+    <symbol id="i-js" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10.5 9v6.2a1.8 1.8 0 0 1-3.3 1"/><path d="M17.5 10a2 2 0 0 0-1.8-1c-1.1 0-1.9.7-1.9 1.6 0 2.2 3.9 1.3 3.9 3.8 0 1-.9 1.8-2.1 1.8a2.3 2.3 0 0 1-2.1-1.2"/></symbol>
+    <symbol id="i-devices" viewBox="0 0 24 24"><path d="M14 17H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v2"/><path d="M8 21h6"/><path d="M11 17v4"/><rect x="16" y="11" width="6" height="10" rx="1.5"/></symbol>
+    <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7"/><path d="M18 10.5a6 6 0 0 1-6 6H8.5"/></symbol>
+    <symbol id="i-office" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9 8-2 2 2 2"/><path d="m15 8 2 2-2 2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+    <!-- Decorative neon glyphs (filled shapes) -->
+    <symbol id="g-burst" viewBox="0 0 100 100"><path d="M50 0 58 30 87 13 70 42 100 50 70 58 87 87 58 70 50 100 42 70 13 87 30 58 0 50 30 42 13 13 42 30Z"/></symbol>
+    <symbol id="g-spark" viewBox="0 0 100 100"><path d="M50 0C54 34 66 46 100 50 66 54 54 66 50 100 46 66 34 54 0 50 34 46 46 34 50 0Z"/></symbol>
+    <symbol id="g-clover" viewBox="0 0 100 100"><path d="M50 50C50 22 72 6 86 20s-2 36-36 30c34-6 50 16 36 30S50 78 50 50c0 28-22 44-36 30s2-36 36-30C16 56 0 34 14 20s36 2 36 30Z"/></symbol>
+    <symbol id="g-ring" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M0 0h100v100H0Zm50 20a30 30 0 1 0 0 60 30 30 0 0 0 0-60Z"/></symbol>
+  </svg>
+
+  <!-- ===== Loader: counts to 100, then slides away (removed by main.js) ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <p class="loader-name"><span>Ambreen</span><span>Sultana</span></p>
+      <p class="loader-count"><span id="loader-count">0</span>%</p>
+    </div>
+    <div class="loader-line"><span id="loader-line"></span></div>
+  </div>
+
+  <!-- Custom cursor (desktop with a mouse only) -->
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label" id="cursor-label"></span></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Background: aurora light, particles, film grain (decoration only) -->
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo" aria-label="Ambreen Sultana, back to top">
+        <span class="logo-avatar"><img id="logo-photo" src="" alt="" width="40" height="40" /></span>
+        <span class="logo-text"><b data-field="firstName"></b><i data-field="lastName"></i></span>
+      </a>
+
+      <!-- Desktop: pill navigation with a sliding highlight -->
+      <nav class="pill-nav" aria-label="Main">
+        <span class="pill-nav-glow" id="pill-glow" aria-hidden="true"></span>
+        <ul id="pill-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#certifications">Certificates</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#resume">Resume</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm magnetic"><span class="status-dot"></span> Let's talk</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Full-screen menu ===== -->
+  <div class="menu" id="menu" aria-label="Menu" hidden>
+    <div class="menu-inner">
+      <nav aria-label="Menu">
+        <ol class="menu-links" id="menu-links">
+          <li><a href="#home"><small>01</small>Home</a></li>
+          <li><a href="#about"><small>02</small>About</a></li>
+          <li><a href="#projects"><small>03</small>Work</a></li>
+          <li><a href="#skills"><small>04</small>Skills</a></li>
+          <li><a href="#services"><small>05</small>Services</a></li>
+          <li><a href="#certifications"><small>06</small>Certificates</a></li>
+          <li><a href="#journey"><small>07</small>Journey</a></li>
+          <li><a href="#resume"><small>08</small>Resume</a></li>
+          <li><a href="#contact"><small>09</small>Contact</a></li>
+        </ol>
+      </nav>
+      <aside class="menu-side">
+        <p class="eyebrow">Say hello</p>
+        <a class="menu-mail" id="menu-mail" href="#"></a>
+        <ul class="socials" id="menu-socials" aria-label="Social links"></ul>
+        <p class="menu-meta"><svg class="icon"><use href="#i-pin" /></svg> <span data-field="location"></span></p>
+      </aside>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===== 1. Home ===== -->
+    <section id="home" class="hero">
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="hero-intro hero-in" style="--d:0">
+            <b data-field="name"></b>
+            <span class="hero-role"><span class="typing-prefix" aria-hidden="true">/</span> <span id="typed" data-field="role"></span><span class="caret" aria-hidden="true"></span></span>
+          </p>
+
+          <!-- The three big lines come from "headline" in data.js -->
+          <h1 class="hero-title" id="hero-title"></h1>
+
+          <p class="lead hero-in" style="--d:6" data-field="tagline"></p>
+
+          <div class="hero-actions hero-in" style="--d:7">
+            <a href="#projects" class="btn btn-light magnetic" data-cursor="Go">
+              View selected work <svg class="icon"><use href="#i-arrow-up-right" /></svg>
+            </a>
+            <a href="#" class="btn btn-ghost magnetic" id="hero-cv" download>
+              <svg class="icon"><use href="#i-download" /></svg> Download CV
+            </a>
+          </div>
+
+          <div class="hero-meta hero-in" style="--d:8">
+            <ul class="highlights" id="highlights"></ul>
+            <ul class="socials" id="hero-socials" aria-label="Social links"></ul>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-in" style="--d:3" id="hero-visual">
+          <div class="portrait">
+            <div class="portrait-frame">
+              <img id="profile-photo" src="" alt="Portrait of Ambreen Sultana" width="860" height="860" fetchpriority="high" />
+              <span class="portrait-scan" aria-hidden="true"></span>
+            </div>
+            <span class="portrait-ring" aria-hidden="true"></span>
+          </div>
+          <span class="float-chip chip-1" aria-hidden="true"><svg class="icon"><use href="#i-html" /></svg> HTML</span>
+          <span class="float-chip chip-2" aria-hidden="true"><svg class="icon"><use href="#i-css" /></svg> CSS</span>
+          <span class="float-chip chip-3" aria-hidden="true"><svg class="icon"><use href="#i-js" /></svg> JavaScript</span>
+
+          <!-- Rotating circular badge -->
+          <a href="#contact" class="orbit-badge" aria-label="Available for opportunities. Go to contact">
+            <svg viewBox="0 0 200 200" class="orbit-text" aria-hidden="true">
+              <defs><path id="badge-circle" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0" /></defs>
+              <text><textPath href="#badge-circle" id="badge-text">Available for opportunities ✳ Gilgit · GMT+5 ✳</textPath></text>
+            </svg>
+            <span class="orbit-core"><svg class="icon"><use href="#i-arrow-up-right" /></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curved moving ribbon of skills -->
+    <div class="ribbon" aria-hidden="true">
+      <svg viewBox="0 0 1440 170" preserveAspectRatio="none" class="ribbon-svg">
+        <use href="#ribbon-path" class="ribbon-band" />
+        <text class="ribbon-text"><textPath href="#ribbon-path" id="ribbon-text" startOffset="0"></textPath></text>
+      </svg>
+    </div>
+
+    <!-- Proof strip: where Ambreen trained and was certified -->
+    <div class="proof container reveal" id="proof">
+      <p class="eyebrow">Trained &amp; certified at</p>
+      <ul class="proof-list" id="proof-list"></ul>
+    </div>
+
+    <!-- ===== 2. About Me ===== -->
+    <section id="about" class="section about">
+      <!-- Pinned statement: words light up as you scroll -->
+      <div class="statement-wrap" id="statement-wrap">
+        <div class="statement-sticky">
+          <div class="container">
+            <p class="eyebrow">About me</p>
+            <p class="statement" id="statement"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container about-grid">
+        <div class="about-copy">
+          <h2 class="reveal">Who <span class="gradient-text">I am</span></h2>
+          <div id="about-text" class="about-text reveal"></div>
+          <p class="about-tag reveal"><svg class="icon"><use href="#i-pin" /></svg> <span data-field="location"></span></p>
+        </div>
+        <div>
+          <p class="eyebrow reveal">Education, training &amp; certificates</p>
+          <ol class="credentials" id="credentials"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Work / Projects ===== -->
+    <section id="projects" class="section work">
+      <div class="work-panel" id="work-panel">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow reveal">Selected work</p>
+              <h2 class="display reveal">Things I've <span class="gradient-text">built</span><svg class="glyph glyph-inline spin" aria-hidden="true"><use href="#g-burst" /></svg></h2>
+            </div>
+            <div class="filters reveal" id="project-filters" role="group" aria-label="Filter projects"></div>
+          </div>
+          <div class="showcase" id="projects-list"></div>
+          <p class="empty-note" id="projects-empty" hidden>No projects in this category yet.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Skills ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Skills</p>
+            <h2 class="display reveal">My <span class="gradient-text">toolkit</span></h2>
+          </div>
+          <p class="section-intro reveal">No made-up percentages: pick a skill to see where I actually used it.</p>
+        </div>
+        <div class="skills" id="skills-groups"></div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Services ===== -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Services</p>
+            <h2 class="display reveal">What I <span class="gradient-text">do</span><svg class="glyph glyph-inline float" aria-hidden="true"><use href="#g-clover" /></svg></h2>
+          </div>
+          <a href="#contact" class="btn btn-ghost magnetic reveal">Start a project <svg class="icon"><use href="#i-arrow-up-right" /></svg></a>
+        </div>
+        <ol class="services" id="services-list"></ol>
+      </div>
+    </section>
+
+    <!-- ===== 6. Certifications ===== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Certifications</p>
+            <h2 class="display reveal">Certified <span class="gradient-text">&amp; trained</span></h2>
+          </div>
+        </div>
+        <div class="cert-layout" id="certifications-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== 7. Education & Experience ===== -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Education &amp; Experience</p>
+            <h2 class="display reveal">The <span class="gradient-text">journey</span></h2>
+          </div>
+        </div>
+        <div class="journey" id="journey-line">
+          <div class="journey-track" aria-hidden="true"><span></span></div>
+          <ol class="journey-list" id="journey-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. Resume / CV ===== -->
+    <section id="resume" class="section">
+      <div class="container resume-grid">
+        <div class="resume-info">
+          <p class="eyebrow reveal">Resume / CV</p>
+          <h2 class="display reveal">My <span class="gradient-text">resume</span></h2>
+          <p class="section-intro reveal">A one-page summary of my education, training, skills and projects. View it here, download it as a PDF, or print it.</p>
+          <div class="resume-actions reveal">
+            <button class="btn btn-primary magnetic" id="view-resume" type="button">
+              <svg class="icon"><use href="#i-eye" /></svg> View CV
+            </button>
+            <a class="btn btn-ghost magnetic" id="download-resume" href="#" download>
+              <svg class="icon"><use href="#i-download" /></svg> Download PDF
+            </a>
+            <button class="btn btn-text" id="print-resume" type="button">
+              <svg class="icon"><use href="#i-printer" /></svg> Print
+            </button>
+          </div>
+        </div>
+        <!-- A small "paper" preview. Built from data.js, so it always matches the site -->
+        <button class="resume-paper reveal" id="resume-preview" type="button" aria-label="Open the full resume" data-cursor="Open">
+          <span class="resume-paper-inner">
+            <article class="resume" id="resume-doc"></article>
+          </span>
+          <span class="resume-paper-hint"><svg class="icon"><use href="#i-zoom" /></svg> Click to open</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== 9. Contact ===== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <p class="eyebrow reveal">Contact</p>
+        <h2 class="contact-title reveal">Let's build<br />something <span class="gradient-text">together</span><svg class="glyph glyph-inline spin" aria-hidden="true"><use href="#g-spark" /></svg></h2>
+        <div class="big-mail reveal">
+          <a id="big-mail" href="#" data-cursor="Write"></a>
+          <button class="btn btn-ghost btn-sm" type="button" id="copy-mail">
+            <svg class="icon"><use href="#i-copy" /></svg> <span>Copy email</span>
+          </button>
+        </div>
+        <ul class="open-to reveal" id="open-to" aria-label="What I can help with"></ul>
+
+        <div class="contact-grid">
+          <ul class="contact-list reveal" id="contact-list"></ul>
+          <form class="contact-form glass reveal" id="contact-form">
+            <div class="field">
+              <input type="text" id="f-name" name="name" required autocomplete="name" placeholder=" " />
+              <label for="f-name">Your name</label>
+            </div>
+            <div class="field">
+              <input type="email" id="f-email" name="email" required autocomplete="email" placeholder=" " />
+              <label for="f-email">Your email</label>
+            </div>
+            <div class="field">
+              <textarea id="f-message" name="message" rows="4" required placeholder=" "></textarea>
+              <label for="f-message">Message</label>
+            </div>
+            <button class="btn btn-primary magnetic" type="submit">
+              Send message <svg class="icon"><use href="#i-send" /></svg>
+            </button>
+            <p class="form-note">This opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"></div></div>
+    <div class="container footer-grid">
+      <div>
+        <p class="eyebrow">Local time</p>
+        <p class="clock"><span id="clock">--:--</span> <small><span data-field="location"></span> · <span data-field="timeZoneLabel"></span></small></p>
+      </div>
+      <ul class="socials" id="footer-socials" aria-label="Social links"></ul>
+      <a href="#home" class="footer-top" data-cursor="Up">Back to top <svg class="icon"><use href="#i-arrow-up" /></svg></a>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> <span data-field="name"></span>. Built with HTML, CSS &amp; JavaScript.</p>
+      <p class="footer-big" aria-hidden="true" data-field="firstName"></p>
+    </div>
+  </footer>
+
+  <!-- Back to top (the ring fills as you scroll) -->
+  <a href="#home" class="to-top" id="to-top" aria-label="Back to top">
+    <svg class="icon"><use href="#i-arrow-up" /></svg>
+  </a>
+
+  <!-- Pop-up used for certificates, project galleries and the resume -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-bar">
+      <p class="lightbox-title" id="lightbox-title"></p>
+      <div class="lightbox-actions" id="lightbox-actions"></div>
+      <button class="icon-btn" type="button" id="lightbox-close" aria-label="Close">
+        <svg class="icon"><use href="#i-x" /></svg>
+      </button>
+    </div>
+    <div class="lightbox-body" id="lightbox-body"></div>
+  </dialog>
+
+  <!-- Small message that appears at the bottom (e.g. "Email copied") -->
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <!-- data.js must load first: main.js uses the data inside it -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
