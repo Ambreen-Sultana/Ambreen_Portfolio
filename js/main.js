@@ -128,7 +128,7 @@ $("about-text").innerHTML = profile.about.map((p) => `<p>${esc(p)}</p>`).join(""
 /* Credentials: degree, trainings and certificates in one list */
 const credentials = [
   ...portfolio.education.map((e) => ({ ic: "cap", kind: "Education", title: e.degree, place: e.school, date: e.dates })),
-  ...portfolio.experience.map((e) => ({ ic: "briefcase", kind: "Training", title: e.role, place: e.company, date: e.dates })),
+  ...portfolio.experience.map((e) => ({ ic: "briefcase", kind: "Experience", title: e.role, place: e.company, date: e.dates })),
   ...portfolio.certifications.map((c) => ({ ic: "award", kind: "Certificate", title: c.title, place: c.issuer, date: c.date })),
 ];
 $("credentials").innerHTML = credentials
@@ -281,8 +281,9 @@ $("services-list").innerHTML = portfolio.services
 /* ---------- 6. Certifications ---------- */
 hideIfEmpty(portfolio.certifications, "certifications");
 const certs = portfolio.certifications;
-const featured = certs.find((c) => c.image);
-const others = certs.filter((c) => c !== featured);
+const featuredList = certs.filter((c) => c.image);
+const featured = featuredList[0];
+const others = certs.filter((c) => !c.image);
 
 function certLinks(c) {
   return `
@@ -294,7 +295,7 @@ function certLinks(c) {
 }
 
 let certHTML = "";
-if (featured) {
+featuredList.forEach((featured) => {
   certHTML += `
     <article class="cert-feature glass reveal">
       <button class="cert-image" type="button" data-cert="${certs.indexOf(featured)}" data-cursor="Zoom" aria-label="Open ${esc(featured.title)} certificate larger">
@@ -308,7 +309,7 @@ if (featured) {
         ${certLinks(featured)}
       </div>
     </article>`;
-}
+});
 if (others.length) {
   certHTML += `
     <div class="cert-stack">
@@ -330,6 +331,7 @@ if (others.length) {
 }
 $("certifications-list").innerHTML = certHTML;
 if (!featured) $("certifications-list").classList.add("no-feature");
+else if (featuredList.length > 1 && !others.length) $("certifications-list").classList.add("all-feature");
 
 /* ---------- 7. Education & Experience (one timeline) ---------- */
 const journey = [
